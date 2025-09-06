@@ -1,0 +1,135 @@
+.budget-page {
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 30px;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+.budget-heading {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 28px;
+  color: #2e7d32;
+}
+
+/* ===== Form ===== */
+.budget-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.budget-form input,
+.budget-form select,
+.budget-form button {
+  padding: 10px 14px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.budget-form input,
+.budget-form select {
+  flex: 1;
+  min-width: 180px;
+}
+
+.budget-form button {
+  background-color: #4caf50;
+  color: white;
+  cursor: pointer;
+  border: none;
+  font-weight: bold;
+}
+
+.budget-form button:hover {
+  background-color: #388e3c;
+}
+
+/* ===== Summary Cards ===== */
+.summary-cards {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 30px;
+  gap: 15px;
+}
+
+.card {
+  flex: 1;
+  padding: 18px;
+  text-align: center;
+  font-size: 18px;
+  border-radius: 12px;
+  font-weight: bold;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.income {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.expense {
+  background: #ffebee;
+  color: #c62828;
+}
+
+.balance {
+  background: #e3f2fd;
+  color: #1565c0;
+}
+
+/* ===== Charts ===== */
+.charts-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.chart-section {
+  flex: 1;
+  min-width: 300px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* ===== Transactions Table ===== */
+.transactions h3 {
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.transactions table {
+  width: 100%;
+  border-collapse: collapse;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.transactions th,
+.transactions td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.transactions th {
+  background-color: #1976d2;
+  color: white;
+}
+
+.transactions tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.transactions tr:hover {
+  background-color: #f1f1f1;
+}

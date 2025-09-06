@@ -1,0 +1,78 @@
+/* signup.css */
+
+.sign-all {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  font-family: Arial, sans-serif;
+}
+
+form {
+  background: #fff;
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.2);
+  width: 350px;
+  text-align: center;
+}
+
+.signup,
+.login {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 18px;
+  text-align: left;
+}
+
+.signup label,
+.login label {
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.signup input,
+.login input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.signup input:focus,
+.login input:focus {
+  border-color: #2575fc;
+  box-shadow: 0px 0px 6px rgba(37, 117, 252, 0.4);
+}
+
+.but-sign {
+  margin-top: 20px;
+}
+
+.but-sign button {
+  width: 100%;
+  padding: 12px;
+  background: #2575fc;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.but-sign button:hover {
+  background: #1a5edb;
+}
+
+/* Message (Success / Error) */
+p {
+  margin: 10px 0 0;
+  font-size: 14px;
+  font-weight: 500;
+}

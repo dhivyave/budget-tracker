@@ -1,0 +1,108 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Page Background */
+.dashboard {
+  min-height: 100vh;
+  padding: 40px;
+  background: linear-gradient(135deg, #f5f7fa, #e6ebf0);
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+}
+
+/* Heading */
+.dashboard-heading {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 40px;
+}
+
+/* Cards Container */
+.dashboard-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+/* Individual Cards */
+.dashboard-card {
+  background: #fff;
+  width: 280px;
+  padding: 30px 20px;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+}
+
+/* Card Hover Effect */
+.dashboard-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Card Headings */
+.dashboard-card h2 {
+  font-size: 1.5rem;
+  color: #2c3e50;
+  margin-bottom: 15px;
+}
+
+/* Card Description */
+.dashboard-card p {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+/* Card Buttons */
+.card-btn {
+  padding: 10px 22px;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 30px;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Button Colors */
+.goals-card .card-btn {
+  background: linear-gradient(135deg, #f6d365, #fda085);
+  box-shadow: 0 4px 15px rgba(253, 160, 133, 0.4);
+}
+
+.budget-card .card-btn {
+  background: linear-gradient(135deg, #4facfe, #00c6fb);
+  box-shadow: 0 4px 15px rgba(0, 198, 251, 0.4);
+}
+
+.expenses-card .card-btn {
+  background: linear-gradient(135deg, #43e97b, #38f9d7);
+  box-shadow: 0 4px 15px rgba(56, 249, 215, 0.4);
+}
+
+/* Button Hover */
+.card-btn:hover {
+  transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .dashboard-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .dashboard-card {
+    width: 80%;
+  }
+}

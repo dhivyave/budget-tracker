@@ -1,0 +1,111 @@
+/* ===== Budget Page ===== */
+.budget-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 30px;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+/* ===== Heading ===== */
+.budget-heading {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 28px;
+  color: #2e7d32;
+}
+
+/* ===== Form ===== */
+.budget-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.budget-form input,
+.budget-form select,
+.budget-form button {
+  padding: 10px 14px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.budget-form input,
+.budget-form select {
+  flex: 1;
+  min-width: 200px;
+}
+
+.budget-form input:focus,
+.budget-form select:focus {
+  border-color: #4caf50;
+  box-shadow: 0 0 4px rgba(76, 175, 80, 0.4);
+}
+
+.budget-form button {
+  background-color: #4caf50;
+  color: white;
+  cursor: pointer;
+  border: none;
+  font-weight: bold;
+}
+
+.budget-form button:hover {
+  background-color: #388e3c;
+}
+
+/* ===== Chart Section ===== */
+.budget-chart {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+}
+
+/* ===== Records Table ===== */
+.budget-list {
+  margin-top: 20px;
+}
+
+.budget-list h3 {
+  margin-bottom: 12px;
+  font-size: 22px;
+  text-align: center;
+  color: #2e7d32;
+}
+
+.records-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.records-table th,
+.records-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+  font-size: 15px;
+}
+
+.records-table th {
+  background-color: #4caf50;
+  color: white;
+  font-weight: bold;
+}
+
+.records-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.records-table tr:hover {
+  background-color: #f1f1f1;
+}

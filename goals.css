@@ -1,0 +1,119 @@
+/* Goals Page Background */
+.goals-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa, #e6ebf0);
+  padding: 40px;
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+}
+
+/* Heading */
+.goals-heading {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 30px;
+}
+
+/* Add Goal Form */
+.add-goal-form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.add-goal-form input {
+  padding: 10px 15px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+
+.add-goal-form button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #4facfe, #00c6fb);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.add-goal-form button:hover {
+  transform: scale(1.05);
+}
+
+/* Goals List */
+.goals-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+/* Individual Goal Card */
+.goal-card {
+  background: #fff;
+  padding: 20px;
+  width: 300px;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.goal-card:hover {
+  transform: translateY(-5px);
+}
+
+.goal-card h2 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+  color: #2c3e50;
+}
+
+/* Progress Bar */
+.progress-bar {
+  background: #e0e0e0;
+  border-radius: 10px;
+  height: 12px;
+  margin: 15px 0;
+  overflow: hidden;
+}
+
+.progress {
+  height: 100%;
+  background: linear-gradient(135deg, #43e97b, #38f9d7);
+  transition: width 0.4s ease;
+}
+
+/* Contribution Box */
+.contribution-box {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+
+.contribution-box input {
+  width: 100px;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.contribution-box button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #f6d365, #fda085);
+  color: white;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.contribution-box button:hover {
+  transform: scale(1.05);
+}
